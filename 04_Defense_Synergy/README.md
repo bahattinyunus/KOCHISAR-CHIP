@@ -21,11 +21,27 @@ TUSAŞ'ın geliştirdiği KAAN, Türkiye'nin 5. nesil savaş uçağıdır. Bu pl
 
 ### 2. Siber ve Fiziksel Güvenlik Katmanları
 
+<p align="center">
+  <img src="../assets/defense_vision.png" alt="Defense Synergy Vision" width="100%">
+</p>
+
 **Hardware-Level Encryption - Donanım Seviyesinde Şifreleme:**  
-Yazılımsal şifreleme, siber saldırılara karşı savunmasız olabilir. Ancak donanım seviyesinde şifreleme (Hardware Root of Trust), kriptografik anahtarları fiziksel olarak yonga içinde saklar ve yazılımsal müdahalelere karşı neredeyse bağışıktır. KOCHISAR-CHIP, her yongaya gömülü AES-256, RSA ve kuantum-sonrası (post-quantum) şifreleme motorları entegre ederek, ulusal güvenlik verilerinin en yüksek seviyede korunmasını sağlar.
+Yazılımsal şifreleme, siber saldırılara karşı savunmasız olabilir. Ancak donanım seviyesinde şifreleme (Hardware Root of Trust), kriptografik anahtarları fiziksel olarak yonga içinde saklar. 
+
+*   **PUF (Physical Unclonable Functions):** Her yonganın üretim sürecindeki mikroskobik varyasyonları kullanılarak oluşturulan, taklit edilemez "dijital parmak izi".
+*   **Tamper Detection:** Yongaya fiziksel müdahale (örn: lazerle delme) yapıldığında belleği anında silen "self-destruct" mekanizmaları.
+
+**Supply Chain Security ve Hardware Trojan Tespiti:**  
+Yabancı fabrikalarda üretilen yongalarda, "Hardware Trojan" adı verilen casus donanım kapılarının bulunma riski vardır. KOCHISAR-CHIP, %100 yerli üretim hattı ve "Trusted Foundry" sertifikasyonu ile bu riski sıfıra indirir.
+
+*   **GDSII Analizi:** Tasarım dosyalarında (GDSII) olası şüpheli (redundant) mantık kapılarının yapay zeka ile taranması.
+*   **Side-Channel Analysis:** Yonganın güç tüketimi ve elektromanyetik yayılımını analiz ederek gizli süreçlerin tespiti.
 
 **EMP Shielding - Elektromanyetik Darbe Koruması:**  
-Elektromanyetik darbe (EMP) saldırıları, elektronik sistemleri anında devre dışı bırakabilir. KOCHISAR-CHIP'in fabrika ve veri merkezi altyapısı, MIL-STD-188-125 standartlarında EMP koruması ile donatılacaktır. Bu, kritik üretim hatlarının ve veri merkezlerinin, olası bir EMP saldırısında bile operasyonel kalmasını garanti eder.
+Elektromanyetik darbe (EMP) saldırıları, elektronik sistemleri anında devre dışı bırakabilir. 
+
+*   **Faraday Kafesleri:** Veri merkezleri ve fabrika kontrol odaları, bakır kaplamalı duvarlarla (Faraday Cage) izole edilmiştir.
+*   **MIL-STD-188-125:** Nükleer patlama kaynaklı EMP saldırılarına karşı askeri standartlarda koruma.
 
 ---
 
