@@ -8,8 +8,11 @@ KOCHISAR-CHIP'in kalbi olan Ar-Ge laboratuvarları, yonga tasarımından (design
 
 ### Faz 1: Tasarım (Logic & Physical Design)
 
-**ASIC Tasarımı - Application Specific Integrated Circuits:**  
-Savunma sanayiine özel (Custom) yonga mimarileri, genel amaçlı işlemcilerden farklı olarak, belirli bir görev için optimize edilmiş donanım çözümleridir. Örneğin, bir füze güdüm sistemi için tasarlanan ASIC, gerçek zamanlı sinyal işleme, düşük güç tüketimi ve yüksek güvenilirlik gerektirir. KOCHISAR-CHIP'in ASIC tasarım ekibi, ASELSAN, ROKETSAN ve TUSAŞ gibi kurumlarla doğrudan iş birliği yaparak, milli savunma sistemlerinin ihtiyaç duyduğu özelleşmiş yonga setlerini tasarlayacaktır. Bu, sadece teknolojik bir başarı değil, aynı zamanda stratejik bir bağımsızlık adımıdır.
+**ASIC Tasarımı ve PDK (Process Design Kit):**  
+Savunma sanayiine özel (Custom) yonga mimarileri, genel amaçlı işlemcilerden farklı olarak, belirli bir görev için optimize edilmiş donanım çözümleridir. KOCHISAR-CHIP, müşterilerine (savunma, otomotiv) kendi **PDK'sını (Process Design Kit)** sunarak, onların da fabrika standartlarına uygun tasarım yapabilmelerini sağlar.
+
+*   **IP Core Kütüphanesi:** USB, PCIe, DDR kontrolcüleri gibi standart bloklar hazır olarak sunulur.
+*   **EDA Entegrasyonu:** Cadence ve Synopsys araçlarıyla tam uyumlu tasarım akışları.
 
 **FPGA Programlama - Field Programmable Gate Arrays:**  
 FPGA'ler, üretim sonrası programlanabilen esnek donanım platformlarıdır. Hızlı prototipleme, gerçek zamanlı sinyal işleme ve adaptif sistemler için idealdir. KOCHISAR-CHIP, FPGA tabanlı hızlı prototipleme laboratuvarları kurarak, yeni yonga tasarımlarının üretim öncesi test edilmesini ve optimize edilmesini sağlayacaktır. Bu, geliştirme süresini kısaltırken, maliyetleri de minimize eder.
@@ -21,11 +24,21 @@ RISC-V, açık kaynaklı bir işlemci mimarisidir ve lisans maliyetlerinden bağ
 
 ### Faz 2: Litografi & Fabrikasyon
 
-**EUV Entegrasyonu - Extreme Ultraviolet Lithography:**  
-7 nanometre ve altı düğümler (nodes) için EUV litografi teknolojisi zorunludur. Bu teknoloji, 13.5 nanometre dalga boyunda ultraviyole ışık kullanarak, silikon üzerine inanılmaz derecede küçük transistörler kazır. KOCHISAR-CHIP, EUV entegrasyonu için gerekli temiz oda standartlarını, titreşim izolasyonunu ve hassas optik sistemleri kurma hazırlıklarını şimdiden başlatmaktadır. Bu, Türkiye'nin küresel yarı iletken liginde en üst seviyede yer alması anlamına gelir.
+<p align="center">
+  <img src="../assets/semi_vision.png" alt="Semiconductor Lab Vision" width="100%">
+</p>
 
-**Wafer İşleme - 300mm Silikon Plakalar:**  
-Modern yarı iletken üretimi, 300mm (12-inch) silikon plakalar (wafer) üzerinde gerçekleşir. Her bir wafer, yüzlerce hatta binlerce yonga içerebilir. KOCHISAR-CHIP'in üretim hatları, yüksek verimli wafer işleme süreçleri kullanarak, maksimum çıktıyı minimum kayıpla sağlamayı hedefler. Otomatik kusur tespiti, yapay zeka destekli kalite kontrol ve gerçek zamanlı süreç optimizasyonu, bu hedefin temel araçlarıdır.
+**EUV Entegrasyonu - Extreme Ultraviolet Lithography:**  
+7 nanometre ve altı düğümler (nodes) için EUV litografi teknolojisi zorunludur. Bu teknoloji, 13.5 nanometre dalga boyunda ultraviyole ışık kullanarak, silikon üzerine inanılmaz derecede küçük transistörler kazır. 
+
+*   **ASML NXE:3400C Sistemi:** Fabrikamız, dünyanın en gelişmiş litografi tarayıcılarından biri olan NXE:3400C serisi ile donatılacaktır. Bu sistem, saatte 170 wafer işleme kapasitesine sahiptir.
+*   **Vakum Ortamı:** EUV ışığı havada emildiği için, tüm süreç ultra-yüksek vakum altında gerçekleşir.
+
+**Wafer İşleme ve FOUP Sistemleri:**  
+Modern yarı iletken üretimi, 300mm (12-inch) silikon plakalar (wafer) üzerinde gerçekleşir. Her bir wafer, insan eli değmeden, **FOUP (Front Opening Unified Pod)** adı verilen kapalı taşıyıcılar içinde robotik kollarla taşınır.
+
+*   **OHT (Overhead Hoist Transport):** Fabrika tavanında gezen raylı robotlar (OHT), FOUP'ları işlem istasyonları arasında dakikalar içinde taşır.
+*   **Sıfır Kontaminasyon:** Wafer'lar asla fabrika havasıyla doğrudan temas etmez; her zaman kendi mikro-ortamlarında korunurlar.
 
 **Kimyasal Süreç Yönetimi:**  
 Yarı iletken üretimi, yüksek saflıkta (Electronic Grade) kimyasallar gerektirir. Bu kimyasalların yerel tedarik zinciri entegrasyonu, hem maliyetleri düşürür hem de tedarik güvenliğini artırır. KOCHISAR-CHIP, Türkiye'deki kimya endüstrisiyle iş birliği yaparak, bu kritik girdilerin yerli üretimini teşvik edecektir.
