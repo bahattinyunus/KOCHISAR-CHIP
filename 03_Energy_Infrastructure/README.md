@@ -28,9 +28,9 @@ Akıllı şebeke (Smart Grid) sistemleri, enerji üretimi, tüketimi ve depolama
 
 ## 🌱 Sürdürülebilirlik Metrikleri ve Hedefler
 
-| Metrik | Mevcut Durum (2024) | Hedef (Phase 3 - 2035) | Küresel Karşılaştırma |
+| Metrik | Mevcut Durum (2026) | Hedef (Phase 3 - 2035) | Küresel Karşılaştırma |
 | :--- | :--- | :--- | :--- |
-| **Yenilenebilir Enerji Oranı** | %0 | %100 | En yüksek seviye |
+| **Yenilenebilir Enerji Oranı** | %5 (Pilot GES) | %100 | En yüksek seviye |
 | **Karbon Ayak İzi** | Yüksek (Fosil) | Karbon Nötr | Sıfır emisyon |
 | **Enerji Yoğunluğu (kWh/wafer)** | Standart | Ultra-Efficient Fab | %40 daha verimli |
 | **Su Tüketimi (L/wafer)** | Yüksek | %95+ Geri Dönüşüm | Sıfıra yakın atık |
@@ -47,4 +47,4 @@ Yarı iletken üretimi, sadece enerji değil; aynı zamanda büyük miktarda ult
 
 ---
 
-© 2024 KOCHISAR-CHIP Initiative.
+© 2026 KOCHISAR-CHIP Initiative.

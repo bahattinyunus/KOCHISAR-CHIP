@@ -66,4 +66,4 @@ Modern yongalar, sadece hesaplama yapmaz; aynı zamanda kritik verileri de işle
 
 ---
 
-© 2024 KOCHISAR-CHIP Initiative.
+© 2026 KOCHISAR-CHIP Initiative.

@@ -49,4 +49,4 @@ Dünyanın dört bir yanından çip tasarımcılarını, sistem mimarlarını ve
 
 ---
 
-© 2024 KOCHISAR-CHIP Initiative.
+© 2026 KOCHISAR-CHIP Initiative.

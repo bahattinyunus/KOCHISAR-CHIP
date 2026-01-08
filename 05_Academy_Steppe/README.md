@@ -54,4 +54,4 @@ Academy Steppe, sadece KOCHISAR-CHIP için değil; tüm Türkiye için bir model
 
 ---
 
-© 2024 KOCHISAR-CHIP Initiative.
+© 2026 KOCHISAR-CHIP Initiative.

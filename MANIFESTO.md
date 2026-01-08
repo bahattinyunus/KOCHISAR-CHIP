@@ -42,4 +42,4 @@ KOCHISAR-CHIP, sadece bir teknoloji projesi değil; bir kültürel dönüşüm, 
 
 ---
 
-© 2024 KOCHISAR-CHIP Initiative. Lead by [Bahattin Yunus Çetin](https://www.linkedin.com/in/bahattinyunus/).
+© 2026 KOCHISAR-CHIP Initiative. Lead by [Bahattin Yunus Çetin](https://www.linkedin.com/in/bahattinyunus/).

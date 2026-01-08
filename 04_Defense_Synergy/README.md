@@ -43,4 +43,4 @@ Ulusal güvenlik krizlerinde, üretim hatlarının hızla kritik yonga setlerine
 
 ---
 
-© 2024 KOCHISAR-CHIP Initiative.
+© 2026 KOCHISAR-CHIP Initiative.
