@@ -8,21 +8,38 @@ Yarı iletken üretimi, dünyanın en enerji yoğun endüstriyel süreçlerinden
 
 ### 1. Güneş Enerjisi Santralleri (GES)
 
-**Tuz Gölü Havzası - Doğal Bir Güneş Tarlası:**  
-Şereflikoçhisar ve Tuz Gölü çevresi, Türkiye'nin en yüksek güneşlenme oranlarına sahip bölgelerinden biridir. Yıllık ortalama 2800+ saat güneşlenme süresi, bu bölgeyi güneş enerjisi üretimi için ideal kılar. KOCHISAR-CHIP, 1000+ dönümlük devasa güneş tarlalarıyla, fabrikaların ihtiyaç duyduğu enerjiyi %100 oranında yeşil kaynaklardan sağlamayı planlamaktadır. Bu, sadece bir enerji projesi değil; aynı zamanda Türkiye'nin enerji bağımsızlığına katkı sağlayan bir ulusal stratejidir.
+### 1. Güneş Enerjisi Santralleri (GES)
 
-**Yüksek Verimli Panel Teknolojileri:**  
-Karasal iklim, yüksek toz oranı ve sıcaklık dalgalanmaları, standart güneş panellerinin verimliliğini düşürebilir. KOCHISAR-CHIP, toza ve karasal iklime dayanıklı, çift taraflı (bifacial) panel teknolojileri kullanarak, enerji üretimini maksimize edecektir. Bu paneller, hem doğrudan güneş ışığından hem de yansıyan ışıktan enerji üretebilir; bu da toplam verimliliği %20-30 oranında artırır.
+<p align="center">
+  <img src="../assets/solar_vision.png" alt="Solar Energy Vision" width="100%">
+</p>
+
+**Tuz Gölü Havzası - Doğal Bir Güneş Tarlası:**  
+Şereflikoçhisar ve Tuz Gölü çevresi, Türkiye'nin en yüksek güneşlenme oranlarına sahip bölgelerinden biridir. Yıllık ortalama 2800+ saat güneşlenme süresi, bu bölgeyi güneş enerjisi üretimi için ideal kılar. KOCHISAR-CHIP, 1000+ dönümlük devasa güneş tarlalarıyla, fabrikaların ihtiyaç duyduğu enerjiyi %100 oranında yeşil kaynaklardan sağlamayı planlamaktadır.
+
+**Yüksek Verimli Bifacial (Çift Yüzlü) Teknoloji ve Albedo Etkisi:**  
+Tuz Gölü'nün beyaz tuz tabakası, güneş ışığını güçlü bir şekilde yansıtır (Yüksek Albedo Etkisi). Standart paneller bu yansıyan ışığı kullanamazken, KOCHISAR-CHIP'in kullanacağı **Bifacial (Çift Yüzlü)** paneller, hem doğrudan gelen hem de yerden yansıyan ışığı elektriğe çevirir.
+
+*   **Verimlilik Artışı:** Tuzun yüksek yansıtıcılığı sayesinde standart sahalara göre %20-30 daha fazla enerji üretimi.
+*   **Robotik Temizlik:** Susuz temizlik robotları, panelleri her gece otonom olarak temizleyerek toz kaynaklı verim kaybını önler.
 
 ---
 
 ### 2. Enerji Depolama ve Mikro-Şebeke Yönetimi
 
-**Tesla-Scale Battery Storage - Devasa Enerji Depolama:**  
-Güneş enerjisi, doğası gereği kesintilidir; gece üretim olmaz, bulutlu havalarda verim düşer. Ancak yarı iletken üretimi, 7/24 kesintisiz enerji gerektirir. KOCHISAR-CHIP, Tesla ölçeğinde lityum-iyon ve gelecekte katı hal (solid-state) enerji depolama üniteleri kurarak, gün boyunca üretilen fazla enerjiyi depolayacak ve gece boyunca kullanacaktır. Bu, fabrikaların hiçbir zaman enerji kesintisi yaşamamasını garanti eder.
+### 2. Enerji Depolama ve Mikro-Şebeke Yönetimi
 
-**Smart Grid Management - Yapay Zeka Destekli Enerji Optimizasyonu:**  
-Akıllı şebeke (Smart Grid) sistemleri, enerji üretimi, tüketimi ve depolamasını gerçek zamanlı olarak optimize eder. Yapay zeka algoritmaları, hava durumu tahminlerini, üretim programlarını ve enerji talebini analiz ederek, enerji verimliliğini %99.99 seviyesinde tutar. Bu, hem maliyetleri düşürür hem de çevresel etkiyi minimize eder.
+**Tesla-Scale Battery Storage ve Vanadyum Redox Flow:**  
+Güneş enerjisi kesintilidir, ancak fabrika 7/24 çalışmak zorundadır. KOCHISAR-CHIP, hibrit bir depolama stratejisi izler:
+
+*   **Lityum-İyon Megapack'ler:** Hızlı frekans tepkisi (frequency response) ve anlık güç dalgalanmalarını dengelemek için.
+*   **Vanadyum Redox Flow Bataryalar (VRFB):** Uzun süreli (10+ saat) enerji depolama için. VRFB, kapasite kaybı olmadan binlerce kez şarj edilebilir ve yanmaz özelliğiyle fabrika güvenliği için idealdir.
+
+**Smart Grid Management ve Dijital İkiz (Digital Twin):**  
+Enerji şebekesinin birebir dijital kopyası (Digital Twin) oluşturularak, AI algoritmalarıyla yönetilecektir.
+
+*   **Öngörücü Analitik:** Meteoroloji verileriyle entegre çalışarak, bulut geçişlerini 15 dakika önceden tahmin eder ve batarya deşarjını optimize eder.
+*   **Talep Tarafı Yönetimi (DSM):** Fabrikanın enerji yoğun işlemlerini (örn. fırınlama), üretim verimliliğini etkilemeden güneşin en yoğun olduğu saatlere kaydırır.
 
 ---
 
