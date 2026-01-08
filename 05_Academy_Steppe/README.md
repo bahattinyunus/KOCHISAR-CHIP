@@ -9,10 +9,16 @@ Teknoloji, sadece makinelerle, laboratuvarlarla veya fabrikalarla inşa edilmez;
 ### 1. İhtisas Programları ve Akademik İş Birlikleri
 
 **Yarı İletken Mühendisliği Yüksek Lisans ve Doktora Programları:**  
-KOCHISAR-CHIP, bölge üniversiteleri (Ankara Üniversitesi, Konya Teknik Üniversitesi, Aksaray Üniversitesi) ile ortak yüksek lisans ve doktora programları başlatacaktır. Bu programlar, VLSI tasarımı, litografi süreçleri, malzeme bilimi ve mikro-elektronik alanlarında uzmanlaşmış mühendisler yetiştirmeyi hedefler. Öğrenciler, teorik eğitimlerini KOCHISAR-CHIP'in gerçek üretim hatlarında uygulama fırsatı bulacak; bu da onları endüstriye hazır, deneyimli profesyoneller haline getirecektir.
+KOCHISAR-CHIP, bölge üniversiteleri ile ortak yüksek lisans ve doktora programları başlatacaktır. Müfredat, endüstri ihtiyaçlarına göre şekillendirilmiştir:
+
+*   **Çekirdek Dersler:** Advanced Solid State Physics, VLSI Design Automation, Quantum Mechanics for Engineers.
+*   **Laboratuvar Pratiği:** Tez çalışmalarının doğrudan fabrika hattında (on-site) yapılması.
 
 **Temiz Oda Operatörlüğü ve Teknik Lise Programları:**  
-Yarı iletken üretimi, sadece yüksek dereceli mühendisler değil; aynı zamanda teknik lise seviyesinde uzmanlaşmış, temiz oda operasyonlarını yönetebilen nitelikli personel gerektirir. KOCHISAR-CHIP, bölgedeki meslek liselerinde özel eğitim programları başlatarak, gençlere yüksek ücretli, teknolojik kariyer fırsatları sunacaktır. Bu, hem bölgesel istihdam yaratır hem de genç neslin teknolojiye olan ilgisini artırır.
+Yarı iletken üretimi, sadece yüksek dereceli mühendisler değil; aynı zamanda teknik lise seviyesinde uzmanlaşmış, temiz oda operasyonlarını yönetebilen nitelikli personel gerektirir. 
+
+*   **Sertifikasyon:** ISO 14644 standartlarında Clean Room Gowning ve Contamination Control eğitimi.
+*   **İstihdam Garantisi:** Programı başarıyla tamamlayan teknisyenlere doğrudan işe alım garantisi.
 
 **Küresel Üniversitelerle Değişim Programları:**  
 MIT, Stanford, TSMC Academy gibi dünya çapında tanınan kurumlarla öğrenci ve öğretim üyesi değişim programları düzenlenecektir. Bu, KOCHISAR-CHIP'in küresel bilgi ağına entegre olmasını ve en son teknolojilere erişimini garanti eder.
@@ -21,8 +27,16 @@ MIT, Stanford, TSMC Academy gibi dünya çapında tanınan kurumlarla öğrenci 
 
 ### 2. Silikon Bozkırı Yaşam Kültürü ve Yetenek Çekimi
 
-**Reverse Brain Drain - Beyin Göçünü Tersine Çevirmek:**  
-Türkiye, yıllardır en yetenekli mühendislerini yurt dışına kaybediyor. KOCHISAR-CHIP, bu trendi tersine çevirmeyi hedefler. "Grand Project" heyecanı, yüksek yaşam standartları, rekabetçi maaşlar ve anlamlı bir misyonun parçası olma fırsatı, yurt dışındaki Türk mühendisleri ve tasarımcıları Şereflikoçhisar'a çekecektir. Bu, sadece bir iş teklifi değil; bir vatan çağrısıdır.
+<p align="center">
+  <img src="../assets/academy_vision.png" alt="Academy Steppe Vision" width="100%">
+</p>
+
+**Reverse Brain Drain (Tersine Beyin Göçü) ve Teşvik Paketleri:**  
+Türkiye, yıllardır en yetenekli mühendislerini yurt dışına kaybediyor. KOCHISAR-CHIP, bu trendi tersine çevirmek için "Grand Project" vizyonunu somut teşviklerle destekler:
+
+*   **Vergi Muafiyeti:** Ar-Ge personeli için 10 yıl boyunca gelir vergisi sıfırlama.
+*   **Relocation Paketleri:** Yurt dışından dönen aileler için taşınma, konut ve uluslararası okul desteği.
+*   **Stock Options:** Çalışanlara şirketin başarısından doğrudan pay alma imkanı (ESOP).
 
 **Global Networking ve Technology Residency:**  
 Uluslararası akademisyenlerin, tasarımcıların ve girişimcilerin "Residency" (yerleşik araştırmacı) olarak çalışabileceği teknoloji köyleri kurulacaktır. Bu köyler, sadece bir çalışma alanı değil; aynı zamanda kültürel değişim, fikir paylaşımı ve inovasyon merkezi olacaktır. Dünyanın dört bir yanından gelen yetenekler, Şereflikoçhisar'da bir araya gelerek, geleceğin teknolojilerini birlikte tasarlayacaktır.
