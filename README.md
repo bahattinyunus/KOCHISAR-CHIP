@@ -204,7 +204,7 @@ Türkiye, yıllarca en yetenekli mühendislerini yurt dışına kaybetti. KOCHIS
 
 ---
 
-## ��️ Mimari ve Stratejik Temeller
+## ••️ Mimari ve Stratejik Temeller
 
 ### Sistem Mimarisi (High-Level Architecture)
 
@@ -246,7 +246,7 @@ graph LR
 
 ---
 
-## � Teknik Spesifikasyonlar ve Üretim Kapasitesi
+## • Teknik Spesifikasyonlar ve Üretim Kapasitesi
 
 ### Hedeflenen Üretim Teknolojileri
 
@@ -303,7 +303,7 @@ Sağlık teknolojileri için giyilebilir ve implante edilebilir biyomedikal sens
 
 ---
 
-## � Repository Yapısı ve Modüller
+## • Repository Yapısı ve Modüller
 
 *   [🏛️ 01_Architecture_Planning](01_Architecture_Planning/README.md): Bölgesel teknoloji vadisinin mekansal planlaması, lojistik düğüm noktaları ve fabrikanın yerleşim simülasyonları bu bölümde yer alır.
 *   [🧪 02_Semiconductor_Lab](02_Semiconductor_Lab/README.md): Yonga tasarımı (ASIC/FPGA), litografi süreçleri, temiz oda (Clean Room) operasyonel standartları ve mikro-mimari Ar-Ge süreçlerine odaklanır.
